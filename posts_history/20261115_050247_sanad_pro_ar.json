@@ -11,9 +11,12 @@
   "model": "claude-sonnet-4-6",
   "attempts": 2,
   "validation_warning": "contains markdown formatting (** or ``` ) — LinkedIn shows it literally; will retry",
-  "status": "draft",
+  "status": "deleted",
   "published": false,
   "approved": false,
-  "approval_required": true,
-  "dry_run": true
+  "approval_required": false,
+  "dry_run": true,
+  "rejected": true,
+  "rejected_at": "2026-11-29T05:20:14.473389+00:00",
+  "rejected_reason": "auto-expired: draft older than 14 days (14d)"
 }

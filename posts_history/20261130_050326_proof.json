@@ -1,0 +1,19 @@
+{
+  "pillar": "proof",
+  "topic": "The contract renewal that was automatic — owner got an email, clicked approve, done",
+  "format": "Build a tight case study: type of company, the problem they had, what changed, the one number that proves it worked",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "A trading company in Muscat had 23 staff contracts expiring across a 6-month window.\n\nTheir HR manager tracked renewals in a shared Excel sheet. Reminders were WhatsApp messages. Two contracts lapsed before anyone noticed — the employees found out when their documents hadn't been updated with immigration.\n\nThat's not a process failure. That's a trust failure.\n\nThey moved contract management to SmartPRO Hub. Every contract got an expiry trigger, an e-signature workflow, and an owner approval step, all connected.\n\nNext renewal cycle: owner gets an email, reviews the contract, clicks approve. Done.\n\nNo chasing. No missed dates. No WhatsApp threads.\n\n0 lapsed contracts in the following quarter.\n\nHR managers in Oman are already juggling work permit tracking, payroll, and Ministry of Labour filings. The problem isn't effort — it's that the information is scattered across too many places, and nothing talks to anything else.\n\nOne connected system fixes that.\n\nIf your renewal process depends on someone remembering to check a spreadsheet, what happens when that person is on leave?\n\nBook a free 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=proof\nOr WhatsApp: https://wa.me/96879665522?text=Hi%2C%20I%20saw%20your%20LinkedIn%20post%20and%20want%20to%20learn%20more%20about%20SmartPRO%20Hub.\n\n#OmanBusiness\n#HRManagement\n#WPS\n#SmartPROHub\n#GCCBusiness",
+  "char_count": 1415,
+  "generated_at": "2026-11-30T05:03:26.768362+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

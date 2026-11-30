@@ -1,0 +1,20 @@
+{
+  "pillar": "proof",
+  "topic": "The contract renewal that was automatic — owner got an email, clicked approve, done",
+  "format": "Build a tight case study: type of company, the problem they had, what changed, the one number that proves it worked",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "Two employees found out their contracts had lapsed — not from HR, but from immigration.\n\nThe HR manager was tracking renewals in a shared Excel sheet. Reminders went out over WhatsApp. Two contracts slipped through before anyone caught it, and the employees only found out when their documents weren't updated at immigration.\n\nThat's not a process problem. That's a trust problem.\n\nThey moved to SmartPRO Hub. Every contract got an expiry trigger, an e-signature workflow, and an owner approval step — all linked. Next renewal cycle: the owner gets an email, reviews the contract, clicks approve. Done.\n\nNo chasing. No missed dates. No WhatsApp threads.\n\n0 lapsed contracts the following quarter.\n\nHR managers in Oman are already carrying work permit tracking, payroll, and Ministry of Labour filings. The issue isn't effort — the information is scattered, and nothing connects to anything else. One system that actually talks to itself fixes that.\n\nIf your renewal process depends on someone remembering to check a spreadsheet, what happens when that person is on leave?\n\nBook a free 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=proof\nOr WhatsApp: https://wa.me/96879665522?text=Hi%2C%20I%20saw%20your%20LinkedIn%20post%20and%20want%20to%20learn%20more%20about%20SmartPRO%20Hub.\n\n#OmanBusiness\n#HRManagement\n#WPS\n#SmartPROHub\n#GCCBusiness",
+  "char_count": 1399,
+  "generated_at": "2026-11-30T05:03:36.223589+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261130_050326_proof.json"
+}

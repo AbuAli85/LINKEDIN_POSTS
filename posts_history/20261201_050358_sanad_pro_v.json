@@ -1,0 +1,20 @@
+{
+  "pillar": "sanad_pro",
+  "topic": "A client portal that shows every company the live status of every government case — without a single phone call",
+  "format": "Open with a number that puts the problem in scale — 924 offices, 40 permits, 15 visa renewals, 200 filings per month — then show what managing that volume without a system actually looks like",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Thursday",
+  "post": "Your Excel sheet is three days old. Your WhatsApp has 12 unread groups. And somewhere in that colour-coded chaos, 40 work permits, 15 visa renewals, and 8 MOL filings are all due this month.\n\nThat's not a system. That's a prayer.\n\nI've watched Sanad staff burn entire mornings answering the same question from different client companies: \"What's the status of our permit?\"\n\nOne call becomes five. Five becomes the whole day. Nothing else gets done.\n\nThe problem isn't the volume. It's that your clients have zero visibility into their own cases — so they call you. Every time. For everything.\n\nA client portal fixes this.\n\nEach company logs in and sees exactly where their cases stand. Work permit submitted. Visa renewal pending Civil Status. MOL filing approved. No call needed. No WhatsApp message at 7pm asking you to check.\n\nYour team stops fielding status calls and actually gets through the work — permits tracked, deadlines met, files moving.\n\n924 licensed Sanad offices are managing this same chaos right now. The ones handling 30+ clients without losing their minds aren't doing anything heroic. They've just stopped being the only people in the room who know what's going on.\n\nWorth asking yourself: how many hours a week does your team spend just telling clients what's already in your system?\n\nTry the Sanad AI Assistant free — instant answers on work permits, visas & government fees: https://thesmartpro.io/sanad/assistant?utm_source=linkedin&utm_medium=social&utm_campaign=sanad-pro\n\n#OmanBusiness\n#HRManagement\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1566,
+  "generated_at": "2026-12-01T05:04:09.371275+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261201_050359_sanad_pro.json"
+}

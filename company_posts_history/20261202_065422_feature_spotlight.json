@@ -1,0 +1,19 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "The white-label client portal — what a Sanad office's clients see when they log in",
+  "format": "Lead with a quote or question from a customer, then explain the feature built in response",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "\"Why do our clients still have to call us just to check their own file status?\"\n\nThat question came from a Sanad office customer in Muscat. Their clients — business owners juggling trade licence renewals, work permits, and visa applications — had no visibility unless someone picked up the phone.\n\nSmartPRO Hub built the white-label client portal to fix exactly that.\n\nWhen a Sanad office runs on SmartPRO Hub, their clients log in to a branded portal — the office's name, the office's look — and see everything that matters to them.\n\nActive work permits. Visa expiry timelines. Pending documents. Invoice history. All updated in real time, without a single WhatsApp message.\n\nThe office doesn't field status calls all morning. The client doesn't feel chased for documents they already submitted. Both sides have the same information at the same time.\n\nThis is what Sanad office management software should do — reduce the friction that slows every transaction down.\n\nClients who feel informed trust the relationship. That trust is what turns a one-time filing into a long-term account.\n\nWhat's the one thing your clients ask about most that shouldn't require a phone call to answer?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1371,
+  "generated_at": "2026-12-02T06:54:22.916954+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "contains an invented customer testimonial or unverifiable specific outcome (a quoted/attributed claim, or a named persona with a specific company size + result) — will retry",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true
+}

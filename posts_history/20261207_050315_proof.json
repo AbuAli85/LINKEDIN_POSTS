@@ -1,0 +1,19 @@
+{
+  "pillar": "proof",
+  "topic": "How accurate labour cost data changed the way one owner made pricing decisions",
+  "format": "Walk through the before and after in precise detail — same task, completely different experience from start to finish",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "Ahmed quoted a contract using a labour cost figure from last month's spreadsheet.\n\nIt was off by 18%.\n\nHe found out after the job started. Payroll ran, WPS flagged the actual hours, the overtime, the allowances he hadn't included. He ate the loss and didn't say a word to the client.\n\n---\n\nAfter switching to HR software built for how GCC businesses actually run, the same process looked completely different.\n\nLabour costs pulled live from payroll. Allowances, overtime, end-of-service gratuity calculations — all in the quote before it went out.\n\nHis next bid came in 12% higher than he would have priced it before. He won it anyway. Because the number was real, and he could back up every line.\n\n---\n\nThe problem was never Ahmed's judgment. His data and his decisions just lived in different places. Connecting them closed the gap.\n\nIf your pricing still runs off last month's export — what has that actually cost you?\n\nBook a free 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=proof\nOr WhatsApp: https://wa.me/96879665522?text=Hi%2C%20I%20saw%20your%20LinkedIn%20post%20and%20want%20to%20learn%20more%20about%20SmartPRO%20Hub.\n\n#OmanBusiness\n#HRManagement\n#PayrollOman\n#WPS\n#SmartPROHub",
+  "char_count": 1249,
+  "generated_at": "2026-12-07T05:03:15.901673+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

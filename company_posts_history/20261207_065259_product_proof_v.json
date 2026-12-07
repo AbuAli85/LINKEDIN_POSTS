@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "The HR manager who finally stopped processing leave requests on WhatsApp — what changed in week one",
+  "format": "Open with a SmartPRO Hub product capability, then show the real-world business outcome it enables",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "31 unread WhatsApp messages. That's what an HR manager in Muscat was waking up to every Monday before she'd had her coffee.\n\nLeave requests. Approval follow-ups. Someone asking if their Friday request had even been seen.\n\nForty-five minutes gone before 9am, just digging through threads.\n\nHer first week on SmartPRO Hub's HR and workforce module, that number hit zero. Requests came through the platform. Approvals logged automatically. No follow-up messages, no spreadsheet open in a second tab catching whatever fell through the cracks.\n\nBy Friday, she'd processed 14 leave requests, run a payroll update, and filed an Omanization report — all before lunch.\n\nSix hours back to someone who'd been spending her mornings as a WhatsApp inbox manager.\n\nWe built SmartPRO Hub because Oman businesses keep getting handed software that was built somewhere else, lightly adjusted, and shipped over labeled GCC-ready. That's not the same thing. SmartPRO Hub is bilingual, compliance-ready, and built around how operations actually work here — not retrofitted to approximate it.\n\nIf your HR team is still chasing approvals over chat, it's worth 30 minutes to see what's different.\n\nBook a demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#WPS\n#Omanization",
+  "char_count": 1342,
+  "generated_at": "2026-12-07T06:53:09.343543+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261207_065300_product_proof.json"
+}

@@ -1,0 +1,19 @@
+{
+  "pillar": "sanad_pro",
+  "topic": "What your Sanad office looks like to a client who cannot get a status update without calling you directly",
+  "format": "Build a sharp before/after: managing government services with WhatsApp and Excel versus SmartPRO Hub case tracking and a client portal — show the same week, completely different experience",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Thursday",
+  "post": "Monday morning. 7 clients called before 9am asking the same question: \"What's the status of our work permit?\"\n\nYou knew the answer for maybe three of them.\n\nFor the rest, you opened WhatsApp, scrolled back through 40 threads, found a screenshot someone sent Thursday, and hoped the number on the Excel sheet matched reality.\n\nThat's not a staffing problem. That's a system problem.\n\nHere's the same week, different setup:\n\nEach client logs into their own portal. They see every case — work permit, visa renewal, MOL filing — with the current status, the assigned officer, and the next step. They don't call. They don't need to.\n\nYour team starts the week with a task queue, not a WhatsApp inbox. Expiry alerts fire automatically. Documents sit in a vault, not in someone's phone gallery.\n\nYou go from managing chaos to managing a business.\n\n924 licensed Sanad offices in Oman are the legal backbone of every company's government paperwork. Most are still running on tools that were never built for this job.\n\nSmartPRO Hub was.\n\nStarts at OMR 12/month. 14-day free trial, no card needed. thesmartpro.io\n\nTry the Sanad AI Assistant free — instant answers on work permits, visas & government fees: https://thesmartpro.io/sanad/assistant?utm_source=linkedin&utm_medium=social&utm_campaign=sanad-pro\n\n#OmanBusiness\n#HRManagement\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1362,
+  "generated_at": "2026-12-08T05:02:59.284459+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

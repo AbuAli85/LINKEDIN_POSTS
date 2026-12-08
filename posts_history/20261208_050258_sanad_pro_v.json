@@ -1,0 +1,20 @@
+{
+  "pillar": "sanad_pro",
+  "topic": "What your Sanad office looks like to a client who cannot get a status update without calling you directly",
+  "format": "Build a sharp before/after: managing government services with WhatsApp and Excel versus SmartPRO Hub case tracking and a client portal — show the same week, completely different experience",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Thursday",
+  "post": "40 work permits. 15 visa renewals. 8 MOL filings. 20 clients. Every answer buried in a WhatsApp thread from last Thursday.\n\nYou knew the status on maybe three of them off the top of your head.\n\nThe rest? You scrolled. Forty threads deep, hunting for a screenshot someone sent Thursday afternoon, then cross-checked it against an Excel file that may or may not reflect what actually happened on Monday. That's the job. That's most of the job.\n\nIt's not a staffing problem. It's a system problem — or rather, the absence of one.\n\nSame week, different setup:\n\nEach client has their own portal. Every case is there — work permit, visa renewal, MOL filing — with a current status, an assigned officer, and what happens next. They don't call you asking for updates because they already have them.\n\nYour team opens Monday with a task queue, not 23 unread WhatsApp chats. Expiry alerts go out automatically. Documents live in one place, not scattered across six people's phone galleries.\n\nThat's what running this as an actual business feels like, not just surviving it week to week.\n\nThere are 924 licensed Sanad offices in Oman. They handle the government paperwork that keeps every business here legally operational. Most are still running on tools that were never designed for this — because nothing purpose-built existed.\n\nSmartPRO Hub was built for exactly this.\n\nStarts at OMR 12/month. 14-day free trial, no card needed. thesmartpro.io\n\nTry the Sanad AI Assistant free — instant answers on work permits, visas & government fees: https://thesmartpro.io/sanad/assistant?utm_source=linkedin&utm_medium=social&utm_campaign=sanad-pro\n\n#OmanBusiness\n#HRManagement\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1696,
+  "generated_at": "2026-12-08T05:03:11.099853+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261208_050259_sanad_pro.json"
+}

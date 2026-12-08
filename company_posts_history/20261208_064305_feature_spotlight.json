@@ -1,0 +1,19 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Bilingual (Arabic/English) interface — why a single-language HR system fails Oman businesses",
+  "format": "Walk through a feature in 4-5 steps: what triggers it, what it does, what it prevents, who saves time",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "An HR manager in Muscat sends a leave request form to a new joiner.\n\nThe employee speaks Arabic. The form is in English only. He guesses his way through it, submits it wrong, and HR spends 20 minutes fixing the entry manually.\n\nMultiply that by 50 employees. Every month.\n\nThis is the problem SmartPRO Hub's fully bilingual Arabic/English interface was built to solve — not a translated help page tucked somewhere in settings, but every screen, every field, every workflow, in both languages.\n\nHere's how it actually works:\n\nA new employee logs in and sets their language preference. The entire platform switches — contracts, payslips, leave requests, HR forms. Their manager sees the same data in English. No miscommunication. No manual rework.\n\nFor HR managers running mixed-language teams, this isn't optional. Single-language HR software creates a quiet bottleneck in a lot of Oman businesses — errors that look like employee carelessness but trace straight back to a form the person couldn't properly read.\n\nOur customers see fewer submission errors, faster onboarding, and a lot less back-and-forth once both languages are genuinely supported throughout the platform.\n\nWorth asking yourself: how much HR time are you losing to a system your team can't fully read?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#PayrollOman\n#Omanization",
+  "char_count": 1462,
+  "generated_at": "2026-12-08T06:43:05.474011+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

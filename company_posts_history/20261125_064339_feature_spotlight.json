@@ -11,10 +11,13 @@
   "model": "claude-sonnet-4-6",
   "attempts": 2,
   "validation_warning": "contains an invented customer testimonial or unverifiable specific outcome (a quoted/attributed claim, or a named persona with a specific company size + result) — will retry",
-  "status": "draft",
+  "status": "deleted",
   "published": false,
   "approved": false,
-  "approval_required": true,
+  "approval_required": false,
   "dry_run": true,
-  "has_variant": true
+  "has_variant": true,
+  "rejected": true,
+  "rejected_at": "2026-12-09T06:49:36.921595+00:00",
+  "rejected_reason": "auto-expired: draft older than 14 days (14d)"
 }

@@ -1,0 +1,20 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "WhatsApp Business integration — how client requests flow into a tracked case instead of a group chat",
+  "format": "Open with the specific operational problem, then show how one SmartPRO Hub feature addresses it end-to-end",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "Three work permit renewals. One WhatsApp message buried in a 14-conversation group chat. Nobody knows who's handling it — and by Thursday, the client is still waiting.\n\nThis is how most PRO service requests fall apart. Not from bad intent. From having no real system.\n\nWhen SmartPRO Hub receives that WhatsApp message, it becomes a tracked case. Assigned, timestamped, logged. The client sees what's happening through their portal. The team works from a shared queue instead of scrolling back through a thread hoping they didn't miss anything.\n\nNo screenshot. No follow-up chasing. No \"I thought you had it.\"\n\nWe built this because HR managers, ops directors, and PRO firms across Oman and the GCC were losing billable hours and client trust to tools that were never built for service delivery. WhatsApp is great for a lot of things. Managing permit renewals for paying clients isn't one of them.\n\nEvery request gets one owner and a clear audit trail. That's it.\n\nIf your client requests still live inside WhatsApp groups, that's not a workflow. It's a liability waiting to surface at the worst possible moment.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#GCCBusiness\n#SMEOman\n#HRTech",
+  "char_count": 1300,
+  "generated_at": "2026-12-09T06:49:59.353176+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261209_064951_feature_spotlight.json"
+}

@@ -1,0 +1,19 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "WhatsApp Business integration — how client requests flow into a tracked case instead of a group chat",
+  "format": "Open with the specific operational problem, then show how one SmartPRO Hub feature addresses it end-to-end",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "A client sends a WhatsApp message at 9pm: \"We need to renew three work permits — urgent.\"\n\nIt lands in a group chat with 14 other conversations. Someone screenshots it. Someone else says they'll handle it. By Thursday, nothing has moved — and no one knows who dropped it.\n\nThis is how most PRO service requests die. Not from bad intent. From bad infrastructure.\n\nWhen SmartPRO Hub receives that WhatsApp message, it becomes a tracked case immediately. Assigned, timestamped, logged. The client can see what's happening through their portal. The team works from a shared queue instead of scrolling back through a thread hoping they didn't miss anything.\n\nNo screenshot. No follow-up chasing. No \"I thought you had it.\"\n\nWe built this because our customers — HR managers, ops directors, PRO firms across Oman and the GCC — were bleeding billable hours and client trust into tools that were never designed for service delivery. WhatsApp is great for a lot of things. Managing permit renewals for paying clients isn't one of them.\n\nEvery request gets one owner and a clear audit trail. That's it.\n\nIf your client requests still live inside WhatsApp groups, that's not a workflow. It's a liability waiting to surface at the worst possible moment.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#GCCBusiness\n#SMEOman\n#HRTech",
+  "char_count": 1430,
+  "generated_at": "2026-12-09T06:49:51.543041+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

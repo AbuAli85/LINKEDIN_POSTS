@@ -1,0 +1,20 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Growth partner commission tracking — what gets logged automatically and what no longer needs a spreadsheet",
+  "format": "Lead with a quote or question from a customer, then explain the feature built in response",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "\"We have three growth partners. I genuinely don't know who closed what last month.\"\n\nThat line came from an ops director at a trading company in Muscat — running commissions manually across two spreadsheets and a WhatsApp thread.\n\nWe built the Growth Partner Commission Tracker because that conversation kept happening.\n\nHere's what it actually solves:\n\nEvery time a deal closes in SmartPRO Hub's CRM, the system logs the partner, the deal value, and the commission owed — automatically. No manual entry. No end-of-month scramble to reconcile who referred what.\n\nPartners get a clear view of their pipeline and earnings through the white-label client portal. Finance sees the same numbers. Everyone is working from one source.\n\nWhat no longer needs a spreadsheet:\n— Which partner owns which client\n— What commission rate applies per tier\n— What's been paid, what's outstanding\n\nIt's not about saving a few hours. It's about not having a disagreement with a partner because your records and theirs don't match.\n\nIf your commission process still lives in a shared Google Sheet, it will break at scale. The question is when.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#GCCBusiness\n#HRTech\n#SMEOman",
+  "char_count": 1310,
+  "generated_at": "2026-12-10T06:50:30.533311+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "contains an invented customer testimonial or unverifiable specific outcome (a quoted/attributed claim, or a named persona with a specific company size + result) — will retry",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

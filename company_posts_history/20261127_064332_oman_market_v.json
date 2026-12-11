@@ -10,11 +10,14 @@
   "generated_at": "2026-11-27T06:43:46.378259+00:00",
   "model": "claude-sonnet-4-6",
   "attempts": 1,
-  "status": "draft",
+  "status": "deleted",
   "published": false,
   "approved": false,
-  "approval_required": true,
+  "approval_required": false,
   "dry_run": true,
   "is_variant": true,
-  "variant_of": "20261127_064333_oman_market.json"
+  "variant_of": "20261127_064333_oman_market.json",
+  "rejected": true,
+  "rejected_at": "2026-12-11T06:49:32.323085+00:00",
+  "rejected_reason": "auto-expired: draft older than 14 days (14d)"
 }

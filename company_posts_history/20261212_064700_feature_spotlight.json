@@ -1,0 +1,18 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Auto-expiry alerts for work permits and visas — how the dashboard surfaces renewals 30/60/90 days out",
+  "format": "Walk through a feature in 4-5 steps: what triggers it, what it does, what it prevents, who saves time",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "A work permit expires on a Tuesday. Nobody noticed — because it was buried in a spreadsheet someone last updated in February.\n\nThis isn't rare. For HR teams managing 50–300 employees across Oman and the GCC, it happens more than anyone wants to admit.\n\nHere's how SmartPRO Hub deals with it.\n\nEvery work permit and visa entered into the platform gets a live expiry date attached. The dashboard then surfaces renewals at 90, 60, and 30 days out — automatically. No manual tracking, no calendar reminders, no hoping someone remembers to open the right file.\n\nAt 90 days: the team has time to plan.\nAt 60 days: the renewal workflow can be triggered.\nAt 30 days: it's flagged urgent and escalated automatically.\n\nHR managers see it on login. PRO service teams get it in their task queue. Nothing sits invisible in a tab nobody opens.\n\nWe built this because a lapsed permit isn't just a fine. It's operational disruption, stressed employees, and hours of emergency coordination that could have been avoided entirely with a bit of earlier warning.\n\nOur customers across Oman and the GCC use this to run calmer workforce operations. No scrambling. No surprises at renewal time.\n\nWhat does your current system for tracking permit expiry actually look like?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1437,
+  "generated_at": "2026-12-12T06:47:00.768851+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true
+}

@@ -1,0 +1,20 @@
+{
+  "pillar": "pain",
+  "topic": "Your client signed a contract. It is now in someone's email attachment. What happens when that person leaves?",
+  "format": "Write a numbered list of 4-5 warning signs — make them specific enough that most readers recognise at least three of them",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "A lapsed work permit. A resigned PRO. Three months before anyone noticed.\n\n1. A client contract lives in one person's sent folder — no one else knows it exists.\n2. Your end-of-service gratuity calculations are on a spreadsheet only one person understands.\n3. Work permit expiry dates are tracked in someone's personal calendar.\n4. When that person is sick, everything stops.\n5. When they leave, they take everything with them.\n\nThis isn't a process problem. It's a risk you're already carrying.\n\nA business owner in Muscat told me he found out about a lapsed work permit three months after his PRO resigned. The Ministry of Labour filing had been sitting in a draft email. No reminder. No one else knew to look.\n\nThat's not an unusual story. That's just what happens when compliance lives inside one person's head.\n\nHR software built for Oman should make this kind of thing impossible. Every contract, every Ministry of Labour deadline, every WPS payroll cycle, every visa expiry — it should live somewhere that doesn't depend on who's in the office that week.\n\nPeople leave. Sometimes with notice, sometimes without. The filing doesn't care either way.\n\nIf your answer to \"where is that document?\" is a person's name, that's worth pausing on.\n\nBook a free 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=pain\nOr WhatsApp: https://wa.me/96879665522?text=Hi%2C%20I%20saw%20your%20LinkedIn%20post%20and%20want%20to%20learn%20more%20about%20SmartPRO%20Hub.\n\n#OmanBusiness\n#HRManagement\n#PayrollOman\n#WPS\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1596,
+  "generated_at": "2026-12-12T05:03:43.929022+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261212_050332_pain.json"
+}

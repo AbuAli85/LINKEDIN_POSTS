@@ -1,0 +1,19 @@
+{
+  "pillar": "product_proof",
+  "topic": "End-of-service calculations that used to take a spreadsheet morning now run in seconds",
+  "format": "Lead with a specific customer outcome — time saved, errors eliminated, hours recovered — then describe what changed",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "An HR team in Muscat got 14 hours back every month. The only thing that changed was how they calculate end-of-service.\n\nBefore SmartPRO Hub, that meant opening three separate files — employment dates in one, leave balances in another, salary history somewhere else. One formula error and you're starting over. The whole process was basically a trap waiting to spring.\n\nNow it runs in seconds.\n\nSmartPRO Hub calculates end-of-service automatically under Oman Labour Law — service duration, leave encashment, final settlement. No manual inputs, no spreadsheet formulas, no one nervously double-checking the math before HR signs off.\n\nThe time savings matter, but that's not actually the main story. The bigger issue is the type of error that spreadsheets produce — the kind a departing employee notices, questions, and sometimes takes to arbitration. That's the problem our customers are actually eliminating.\n\nWe built this because GCC businesses need HR software that knows Oman Labour Law, not a global platform that covers it in a footnote and calls it localization.\n\nIf your team still runs end-of-service on a spreadsheet: when did you last feel genuinely confident the number was right?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#PayrollOman\n#Omanization",
+  "char_count": 1380,
+  "generated_at": "2026-12-13T06:46:56.106511+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "A PRO services firm scaled from 15 to 60 client companies without adding admin headcount",
+  "format": "Before/after of a single workflow: same task, two completely different experiences",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "One admin went from managing 15 clients to 60. No new hires. Payroll that used to eat three full days now finishes before lunch.\n\nThat's not a staffing win. That's what happens when you fix the actual problem.\n\nBefore SmartPRO Hub: WPS payroll, work permit tracking, SPF contributions, Ministry of Labour filings — all of it split across spreadsheets and vendor calls. Deadlines lived in someone's head. Filings were traceable only if you dug.\n\nAfter: one connected workflow. Every client's data in one place. Every deadline visible. Every filing on record.\n\nThe admin didn't get faster. The process stopped being broken.\n\nSmartPRO Hub is built specifically for PRO services firms in Oman running this operation — client onboarding through compliance filing — without hitting the ceiling that stops most firms somewhere around 15 or 20 clients.\n\nThat ceiling isn't a people problem. It's a systems problem. And it doesn't announce itself. It just quietly builds — a missed deadline here, a renewal that slipped through there — until something actually goes wrong.\n\nIf you're running 20+ client companies on WhatsApp and spreadsheets, you already know the feeling. The question is whether you sort it out before something gets missed or after.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#WPS\n#Omanization",
+  "char_count": 1423,
+  "generated_at": "2026-12-14T07:01:41.599471+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261214_070131_product_proof.json"
+}

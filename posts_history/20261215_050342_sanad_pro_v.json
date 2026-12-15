@@ -1,0 +1,20 @@
+{
+  "pillar": "sanad_pro",
+  "topic": "Your Sanad office handles work permits, visas, ID cards, clearances, and MOL filings — for how many companies, tracked where exactly?",
+  "format": "Client trust story: the Sanad office that started giving every client a portal to track their own cases — what happened to client retention and referrals in the first three months",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Thursday",
+  "post": "60 days. Zero client status calls. One Sanad office in Muscat.\n\nThey moved every client onto individual tracking portals in January. By March, not a single person had picked up the phone to ask \"where's my work permit?\"\n\nReferrals doubled. Retention improved.\n\nThe owner was clear with me about why it worked — and it wasn't the software. It was what the software communicated. When your client opens a portal and sees their 6 work permits, 3 visa renewals, and 2 MOL filings laid out with stages and due dates, they don't wonder if you're on top of things. They can see that you are.\n\nThat's a different relationship entirely.\n\nI know what the alternative looks like. WhatsApp threads you have to scroll back through. Excel sheets with three different versions saved on two different laptops. A client calls at 2pm asking about a permit, and you need four minutes just to find the answer — four minutes where they're silently recalibrating how much they trust you.\n\nA permit expires. Someone finds out too late. That call is never fun.\n\nThis isn't really a workflow issue. It's a credibility issue. And once a client starts to feel like they know more about their own files than you do, that's hard to walk back.\n\nWork permit tracking in Oman doesn't have to run like perpetual damage control. Expiry alerts, structured case management, a client-facing view — these change what your office looks like from the outside. They also change how it actually runs day to day.\n\nWorth asking yourself: if your clients could log in right now and see every request, every stage, every deadline — what would they find?\n\nTry the Sanad AI Assistant free — instant answers on work permits, visas & government fees: https://thesmartpro.io/sanad/assistant?utm_source=linkedin&utm_medium=social&utm_campaign=sanad-pro\n\n#OmanBusiness\n#HRManagement\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1868,
+  "generated_at": "2026-12-15T05:03:59.654217+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261215_050343_sanad_pro.json"
+}

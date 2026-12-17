@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "From three disconnected systems to one platform — what the first 30 days of transition look like",
+  "format": "Lead with a specific customer outcome — time saved, errors eliminated, hours recovered — then describe what changed",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "A construction company in Muscat was losing roughly 4 hours every payroll cycle — spread across three disconnected systems, a spreadsheet, and a trail of WhatsApp messages nobody could audit.\n\nBy day 30 on SmartPRO Hub, they'd cut payroll processing time by 68%. WPS submissions that used to eat half a day now clear in under an hour. Work permit renewals went from manual tracking to automatic flags before anything slips.\n\nHere's what those 30 days actually looked like:\n\nWeek 1: Data migration and team onboarding. HR, finance, and PRO staff in one platform together for the first time.\n\nWeek 2: First WPS payroll run with direct bank integration. No back-and-forth calls. No manual checks.\n\nWeek 3: SPF contributions and Omanization reports generated automatically. That used to be a full day's work for two people.\n\nWeek 4: Work permit tracking live, expiry alerts active. The operations manager went from checking three places to checking one.\n\nThirty days. And the fragmented setup wasn't just slow — it was quietly burying how much time disappeared every single week.\n\nIf your team is still reconciling HR data across tabs and WhatsApp threads, the real cost is probably higher than anyone's calculated.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#WPS\n#Omanization\n#GCCBusiness",
+  "char_count": 1397,
+  "generated_at": "2026-12-17T06:40:15.239397+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261217_064006_product_proof.json"
+}

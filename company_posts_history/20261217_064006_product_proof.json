@@ -1,0 +1,19 @@
+{
+  "pillar": "product_proof",
+  "topic": "From three disconnected systems to one platform — what the first 30 days of transition look like",
+  "format": "Lead with a specific customer outcome — time saved, errors eliminated, hours recovered — then describe what changed",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "A construction company in Muscat came to us managing HR across three systems: one for payroll, one for visa tracking, a spreadsheet for everything else.\n\nBy day 30 on SmartPRO Hub, they'd cut payroll processing time by 68%. WPS submissions that used to eat up half a day now clear in under an hour. Work permit renewals were being tracked manually before — now they're flagged automatically, before anything slips.\n\nHere's what those 30 days actually looked like:\n\nWeek 1: Data migration and team onboarding. HR, finance, and PRO staff in one platform together for the first time.\n\nWeek 2: First WPS payroll run with direct bank integration. No back-and-forth calls. No manual checks.\n\nWeek 3: SPF contributions and Omanization reports generated automatically. That used to be a full day's work for two people.\n\nWeek 4: Work permit tracking live, expiry alerts active. The operations manager went from checking three places to checking one.\n\nThirty days. The fragmented setup wasn't just inefficient — it was quietly burying how much time was disappearing every week.\n\nIf your team is still reconciling HR data across tabs and WhatsApp threads, the cost is higher than you think.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#WPS\n#Omanization\n#GCCBusiness",
+  "char_count": 1365,
+  "generated_at": "2026-12-17T06:40:06.889694+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

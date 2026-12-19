@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "A Sanad office in Muscat moved 40 client work permits off WhatsApp — no missed renewals in six months",
+  "format": "Tight case study: company profile, problem, what changed, the one number that proves it worked",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "40 work permits. No system. One Muscat Sanad office running compliance on WhatsApp threads, sticky notes, and memory.\n\nNo alerts. No reminders. Just hope that someone remembered before a permit expired.\n\nSix months on SmartPRO Hub: zero missed renewals. Not one.\n\nEvery permit in a single dashboard. Expiry alerts automated. Client updates going out without anyone having to manually chase them down. The team stopped firefighting and started actually managing their workload.\n\nThis is what Sanad office software should do — not just store data, but make sure nothing slips through.\n\nThe problem was never the team. It was WhatsApp. That app is built for conversations. It was never designed to track compliance deadlines across 40 clients simultaneously.\n\nSmartPRO Hub was built specifically for Oman's PRO services environment — Sanad workflows, work permit tracking, government filings, and client portals in one connected platform. Bilingual. Built for GCC compliance.\n\nIf your team is still managing renewals through chat threads, the real risk isn't inefficiency. It's a lapsed permit and an angry client on the other end of a phone call.\n\nWhat's the most stressful deadline your team is currently tracking in a WhatsApp group?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1418,
+  "generated_at": "2026-12-19T06:37:33.317121+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261219_063724_product_proof.json"
+}

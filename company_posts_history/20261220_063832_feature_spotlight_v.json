@@ -1,0 +1,20 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Direct bank integration for WPS submission — what disappears from the HR team's monthly checklist",
+  "format": "Compare 'how most Oman businesses do X today' with 'how SmartPRO Hub customers do X'",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "Most Oman businesses lose 2–3 hours every payroll cycle to a process that hasn't changed in years.\n\nExport the salary file. Format it to bank specs. Email it to finance. Wait for confirmation. Chase the confirmation. File the proof. Repeat.\n\nIt works. Until someone is on leave, or the format changes, or the deadline falls on a Sunday.\n\nSmartPRO Hub customers skip most of that checklist.\n\nWPS payroll submits directly to the bank from inside the platform. The salary file doesn't get emailed around — it gets processed. Confirmation comes back automatically. The audit trail is already there when compliance asks for it.\n\nWhat disappears from the HR team's monthly routine: the export, the formatting, the follow-up, the manual record-keeping. What stays: a 10-minute payroll run with a full log attached.\n\nWe built it this way because WPS errors aren't a minor headache. Late or misformatted submissions trigger Ministry of Labour flags, and no HR manager wants that call.\n\nFor teams managing 20 to 500 employees across Oman, that's one less fire per month. Every month.\n\nIf your WPS process still involves exporting files and chasing emails, come see what a connected payroll workflow actually looks like.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#WPS\n#PayrollOman\n#HRTech\n#OmanBusiness",
+  "char_count": 1394,
+  "generated_at": "2026-12-20T06:38:41.869771+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261220_063833_feature_spotlight.json"
+}

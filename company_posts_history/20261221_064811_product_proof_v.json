@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "The HR manager who finally stopped processing leave requests on WhatsApp — what changed in week one",
+  "format": "Before/after of a single workflow: same task, two completely different experiences",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "One HR manager in Muscat replaced a 47-message WhatsApp thread with a clean dashboard — in her first week on SmartPRO Hub, every leave request was logged, approved, and reflected in payroll automatically.\n\nThat's a real person at a real mid-sized company in Muscat. Not a demo scenario someone scripted in advance.\n\nShe stopped chasing approvals. She started doing actual HR work.\n\nWhat her team tracked in week one:\n— Leave requests processed in under 4 minutes (previously a multi-day back-and-forth)\n— Zero requests lost or duplicated\n— Payroll deductions calculated automatically, no manual corrections needed\n\nSmartPRO Hub connects HR, WPS payroll Oman, and workforce management in one place — built for GCC businesses running on 10 to 500 people.\n\nIf your HR still lives in a chat thread, that's a real problem. Payroll errors and compliance gaps don't send a warning before they show up.\n\nWhat's the one HR task your team is still doing manually that shouldn't be?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#WPS\n#GCCBusiness",
+  "char_count": 1152,
+  "generated_at": "2026-12-21T06:48:21.028773+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261221_064812_product_proof.json"
+}

@@ -10,11 +10,14 @@
   "generated_at": "2026-12-07T05:03:23.428696+00:00",
   "model": "claude-sonnet-4-6",
   "attempts": 1,
-  "status": "draft",
+  "status": "deleted",
   "published": false,
   "approved": false,
-  "approval_required": true,
+  "approval_required": false,
   "dry_run": true,
   "is_variant": true,
-  "variant_of": "20261207_050315_proof.json"
+  "variant_of": "20261207_050315_proof.json",
+  "rejected": true,
+  "rejected_at": "2026-12-21T05:21:49.412740+00:00",
+  "rejected_reason": "auto-expired: draft older than 14 days (14d)"
 }

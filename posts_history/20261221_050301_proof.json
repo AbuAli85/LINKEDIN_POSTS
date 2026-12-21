@@ -1,0 +1,19 @@
+{
+  "pillar": "proof",
+  "topic": "The company that scaled from 30 to 120 employees without adding HR headcount",
+  "format": "State the result first, then walk backwards step by step to show exactly what made it possible",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "A logistics company in Muscat grew from 30 to 120 employees in 18 months.\n\nNo new HR hire. No extra headcount. Same two-person team.\n\nHere's how that's even possible.\n\nAt 30 staff, their HR manager was already drowning — WPS payroll runs, work permit renewals, Ministry of Labour filings, end-of-service calculations done manually in Excel. Everything urgent, nothing automated.\n\nAdding people should have broken them.\n\nInstead, they moved everything onto one platform. WPS payroll with direct bank integration. Automated MOL filings. Work permit tracking with expiry alerts. End-of-service gratuity calculated in seconds, not hours.\n\nThe admin that used to eat three days a month now takes three hours.\n\nThat's not an efficiency gain. That's a different way of operating.\n\nHR software Oman businesses actually need doesn't just store employee records — it handles the compliance, the filings, and the payroll run so your team can focus on the 90 people you're hiring next.\n\nSmartPRO Hub starts at OMR 12/month. 14-day free trial, no credit card.\n\nIf your HR team is still building headcount to keep up with paperwork, the problem isn't headcount.\n\nBook a free 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=proof\nOr WhatsApp: https://wa.me/96879665522?text=Hi%2C%20I%20saw%20your%20LinkedIn%20post%20and%20want%20to%20learn%20more%20about%20SmartPRO%20Hub.\n\n#OmanBusiness\n#HRManagement\n#PayrollOman\n#WPS\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1501,
+  "generated_at": "2026-12-21T05:03:01.064323+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "too long (1501 chars, need <= 1500)",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true
+}

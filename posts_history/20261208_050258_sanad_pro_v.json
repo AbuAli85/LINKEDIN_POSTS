@@ -10,11 +10,14 @@
   "generated_at": "2026-12-08T05:03:11.099853+00:00",
   "model": "claude-sonnet-4-6",
   "attempts": 2,
-  "status": "draft",
+  "status": "deleted",
   "published": false,
   "approved": false,
-  "approval_required": true,
+  "approval_required": false,
   "dry_run": true,
   "is_variant": true,
-  "variant_of": "20261208_050259_sanad_pro.json"
+  "variant_of": "20261208_050259_sanad_pro.json",
+  "rejected": true,
+  "rejected_at": "2026-12-22T05:21:24.699944+00:00",
+  "rejected_reason": "auto-expired: draft older than 14 days (14d)"
 }

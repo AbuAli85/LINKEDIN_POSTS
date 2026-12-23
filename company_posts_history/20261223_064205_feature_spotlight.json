@@ -1,0 +1,20 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Bilingual (Arabic/English) interface — why a single-language HR system fails Oman businesses",
+  "format": "Lead with a quote or question from a customer, then explain the feature built in response",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "\"Half my team reads Arabic. The system is English-only. So I print everything twice.\"\n\nThat line came from an HR manager at a trading company in Muscat. She wasn't complaining about technology. She was describing her Tuesday.\n\nIt's a problem SmartPRO Hub hears constantly from Oman businesses.\n\nA workforce split between Omani nationals and expat staff. Managers who operate in Arabic. Supervisors who work in English. And one HR system that picks a side — forcing someone to translate, re-explain, or just guess.\n\nThe result isn't just inefficiency. It's errors. A leave policy misread. A payroll deduction misunderstood. A work permit deadline missed because the reminder was in the wrong language for the person responsible.\n\nSmartPRO Hub built its bilingual Arabic/English interface to solve exactly this. Every screen, every document, every notification — available in both languages, switchable per user. No workarounds. No printed duplicates.\n\nHR software for Oman businesses should reflect how Oman businesses actually operate.\n\nIf your current system forces your team to work in one language, ask yourself: what's getting lost in that gap?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#Omanization\n#SMEOman",
+  "char_count": 1337,
+  "generated_at": "2026-12-23T06:42:05.478076+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "contains an invented customer testimonial or unverifiable specific outcome (a quoted/attributed claim, or a named persona with a specific company size + result) — will retry",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

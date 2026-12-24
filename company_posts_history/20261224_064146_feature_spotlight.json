@@ -1,0 +1,18 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "WhatsApp Business integration — how client requests flow into a tracked case instead of a group chat",
+  "format": "Walk through a feature in 4-5 steps: what triggers it, what it does, what it prevents, who saves time",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "A client sends a WhatsApp message: \"We need to renew 3 work permits before the end of the month.\"\n\nIn most offices, that message gets screenshotted, forwarded to a group chat, and buried under 40 other texts. Nobody owns it. Nobody tracks it. The deadline passes.\n\nSmartPRO Hub takes that same message and turns it into a tracked case — automatically.\n\nThe client submits via WhatsApp. SmartPRO Hub captures it as a case with a reference number, assigned owner, and due date. The PRO team sees it in their queue, not buried in a chat thread. Status updates go back to the client through the portal. No more \"any update?\" messages.\n\nWhat actually changes: requests stop falling through the cracks. Duplicate work stops happening. That conversation — \"I thought you were handling it\" — stops happening too.\n\nHR managers stop chasing confirmations. Ops directors get a live view of what's in progress. PRO service firms stop running their business from a pinned message.\n\nWe built this because most businesses in Oman are still running PRO services on WhatsApp groups and spreadsheets. That's not a workflow. It's a liability waiting for a bad month.\n\nIf your team is managing client requests in a chat, it's worth fixing before the next deadline slips through.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1447,
+  "generated_at": "2026-12-24T06:41:46.136358+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true
+}

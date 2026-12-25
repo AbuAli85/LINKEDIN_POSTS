@@ -1,0 +1,19 @@
+{
+  "pillar": "oman_market",
+  "topic": "Why HR tech built outside the GCC consistently misses the Oman labour context",
+  "format": "Walk through a structural shift in Oman business (digitization, Omanization, regulatory) and what it means for HR/ops",
+  "language": "en",
+  "segment": "B",
+  "publish_day": "Friday",
+  "post": "HR software built in San Francisco doesn't know what SPF is.\n\nNot the sunscreen. The Social Protection Fund — mandatory for every Omani national on your payroll, with its own contribution structure, deadlines, and Ministry of Labour reporting requirements.\n\nThat gap isn't a minor oversight. It's a design failure.\n\nAs Omanization targets tighten and Vision 2040 pushes the private sector to absorb more national talent, compliance isn't optional. WPS payroll Oman requirements, SPF filings, work permit tracking, Sanad office workflows — these aren't edge cases. They're the job.\n\nGeneric platforms treat them as workarounds. Spreadsheets. Manual uploads. A PRO who keeps everything in his head.\n\nSmartPRO Hub was built because that approach doesn't scale — and in a tightening regulatory environment, it creates real exposure.\n\nOur customers run payroll with SPF auto-calculated, submit Ministry of Labour filings without leaving the platform, and manage Omanization ratios without a separate tracker. In Arabic or English. For OMR 49/month.\n\nThe question for Omani business leaders isn't whether to digitize HR. It's whether the platform you choose was actually built for your context.\n\nInvestor and partnership inquiries: https://thesmartpro.io/investors?utm_source=linkedin&utm_medium=social&utm_campaign=oman-market\n\n#SmartPROHub\n#OmanVision2040\n#HRTech\n#SMEOman\n#Oman",
+  "char_count": 1374,
+  "generated_at": "2026-12-25T06:42:03.240255+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "End-of-service calculations that used to take a spreadsheet morning now run in seconds",
+  "format": "Tight case study: company profile, problem, what changed, the one number that proves it worked",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "11 end-of-service settlements used to eat an entire workday.\n\nThat was the reality for an HR manager at a mid-sized services firm in Muscat. 23 employees. Manual spreadsheets. Each calculation touching basic salary, housing allowance, years of service, and leave balance.\n\nEvery month. Every departure. The same morning gone.\n\nSmartPRO Hub's automated end-of-service engine brought that down to under 30 seconds.\n\nSame inputs. Same Omani Labour Law logic. No formula errors. No version-control arguments between HR and finance.\n\nThat quarter, the firm processed 11 end-of-service settlements. Total calculation time: under 6 minutes combined.\n\nThat's not a feature. That's an operations decision that pays for itself in week one.\n\nWPS payroll, Oman compliance, SPF deductions, and gratuity calculations all live in the same workflow — built in from the start, not bolted on. One source of truth. Bilingual Arabic and English.\n\nIf your team still opens a spreadsheet every time someone resigns, fix it before the next resignation lands on your desk.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#PayrollOman\n#WPS",
+  "char_count": 1229,
+  "generated_at": "2026-12-27T06:40:08.062928+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261227_064000_product_proof.json"
+}

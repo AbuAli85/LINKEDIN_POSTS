@@ -1,0 +1,19 @@
+{
+  "pillar": "sanad_pro",
+  "topic": "There are 924 Sanad offices in Oman — staffed entirely by Omani nationals, handling every company's government paperwork. Most are still managing 30+ clients on WhatsApp. Here is what that looks like on a busy Tuesday.",
+  "format": "Open with a question that forces the reader to calculate their own answer: how many work permits are you tracking right now, and where exactly is that information?",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Thursday",
+  "post": "How many work permits are you tracking right now — and where exactly is that information?\n\nIf your answer is \"somewhere in my WhatsApp,\" you already know what Tuesday feels like.\n\nA busy Sanad office on a normal Tuesday:\n\n40 work permit renewals across 12 clients. 15 residency visas at different stages. 8 MOL filings due this week. And every single update living inside a WhatsApp group that now has 847 unread messages.\n\nA client calls. \"What's the status on my employee's permit?\"\n\nYou open three tabs, scroll through two Excel sheets, and check a WhatsApp thread from last Thursday.\n\nThat's not a workflow. That's triage.\n\n924 licensed Sanad offices in Oman are the legal gateway for every company's government paperwork. The responsibility is real. The tools most offices are using were built for something else entirely.\n\nSanad office management shouldn't mean being the human glue holding scattered information together.\n\nSmartPRO Hub was built specifically for this — structured case tracking, expiry alerts, client portals, and document vaults. Per client. Per service. All in one place.\n\nBefore anything else, try the AI assistant. Free, bilingual, no login needed. It answers work permit tracking questions, government fees, and more — instantly.\n\nTry the Sanad AI Assistant free — instant answers on work permits, visas & government fees: https://thesmartpro.io/sanad/assistant?utm_source=linkedin&utm_medium=social&utm_campaign=sanad-pro\n\n#OmanBusiness\n#HRManagement\n#SmartPROHub\n#Omanization\n#GCCBusiness",
+  "char_count": 1519,
+  "generated_at": "2026-12-29T05:04:47.071739+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "too long (1519 chars, need <= 1500)",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true
+}

@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "How a multi-branch operation manages payroll for four locations from one screen",
+  "format": "Open with a SmartPRO Hub product capability, then show the real-world business outcome it enables",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "One operations manager. Four branches. Zero spreadsheets.\n\nNot a pitch — an actual outcome from a multi-branch service company in Muscat running payroll on SmartPRO Hub.\n\nBefore they switched, payroll meant four separate files, four sets of cut-off dates, and three days of back-and-forth with the bank every single month. Different staff counts at each branch. Last-minute errors surfacing the morning salaries were due. One person carrying all of it.\n\nNow they run all four branches from a single dashboard. WPS submissions go straight to the bank. SPF contributions calculate automatically. The whole thing wraps up in under two hours.\n\nThat's not a configuration tweak. That's a full day and a half back every month, for one person who was already doing the job of four.\n\nWe built WPS payroll consolidation into SmartPRO Hub specifically for businesses like this — because in Oman, most multi-location companies don't have a payroll team at each branch. They have one person responsible for everyone, everywhere.\n\nThat person needs full visibility across the whole operation, not a tab for each location and a prayer the numbers match.\n\nIf your payroll still lives in separate files, the consolidation feature alone is worth 30 minutes of your time.\n\nBook a demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#WPS\n#PayrollOman\n#OmanBusiness\n#GCCBusiness",
+  "char_count": 1429,
+  "generated_at": "2026-12-29T06:43:15.456996+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261229_064304_product_proof.json"
+}

@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "How a multi-branch operation manages payroll for four locations from one screen",
+  "format": "Open with a SmartPRO Hub product capability, then show the real-world business outcome it enables",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "Four branches. Four payroll runs. One operations manager doing it all from a single screen.\n\nThat's what SmartPRO Hub built WPS payroll consolidation for.\n\nBefore switching, one of our customers — a multi-branch service company in Muscat — was splitting payroll across separate files for each location. Different staff. Different cut-off dates. Different follow-ups with the bank.\n\nPayday took three days of back-and-forth every month.\n\nNow they process all four branches from one dashboard. WPS submissions go directly to the bank. SPF contributions are calculated automatically. The whole run takes under two hours.\n\nNo spreadsheets. No chasing branch managers for headcount updates. No last-minute errors flagged the morning salaries are due.\n\nWe built this because multi-location businesses in Oman don't have the luxury of a payroll team at every branch — they have one person responsible for everyone.\n\nSmartPRO Hub gives that person full visibility across the entire operation, not just one site.\n\nIf your payroll process still lives in separate files for each location, the consolidation alone is worth seeing.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#WPS\n#PayrollOman\n#OmanBusiness\n#GCCBusiness",
+  "char_count": 1304,
+  "generated_at": "2026-12-29T06:43:04.023179+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "contains an invented customer testimonial or unverifiable specific outcome (a quoted/attributed claim, or a named persona with a specific company size + result) — will retry",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

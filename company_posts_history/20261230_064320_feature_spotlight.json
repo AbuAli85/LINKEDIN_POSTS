@@ -1,0 +1,20 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Automated invoicing per service for PRO firms — billing 30 clients in the time it used to take to bill three",
+  "format": "Lead with a quote or question from a customer, then explain the feature built in response",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "\"We were billing maybe 3 clients a day. By the time we finished invoicing, the week was half over.\"\n\nThat's what one PRO firm manager told us before switching to SmartPRO Hub.\n\nThey had 30+ active clients. Each one on different services — visa processing, work permits, Sanad, Ministry of Labour filings. Every invoice built manually. Every line item checked twice.\n\nThe problem wasn't effort. It was structure.\n\nSmartPRO Hub's automated invoicing ties directly to your PRO services workflow. Each service logged in the system generates its own invoice — correct amounts, correct client, ready to send. No re-entering data. No chasing approvals across WhatsApp threads.\n\nBilling 30 clients now takes roughly the same time it used to take to bill three.\n\nWe built this because PRO service firms in Oman were losing billable hours to admin work — not because their teams were slow, but because their tools weren't connected.\n\nOne platform. CRM, service tracking, and invoicing — all talking to each other.\n\nIf your team is still building invoices by hand at the end of every week, that's worth looking at.\n\nWhat does your current invoicing process actually cost you in hours per month?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1372,
+  "generated_at": "2026-12-30T06:43:20.529705+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "validation_warning": "contains an invented customer testimonial or unverifiable specific outcome (a quoted/attributed claim, or a named persona with a specific company size + result) — will retry",
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

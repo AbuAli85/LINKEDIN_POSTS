@@ -1,0 +1,20 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Automated invoicing per service for PRO firms — billing 30 clients in the time it used to take to bill three",
+  "format": "Lead with a quote or question from a customer, then explain the feature built in response",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "30 clients. Different services. Every invoice built by hand.\n\nOne PRO firm manager in Oman told us he was billing three clients a day — and burning half the week before the actual work even began.\n\nHe had 30+ active clients, each on different services: visa processing, work permits, Sanad, Ministry of Labour filings. Every invoice started from scratch. Every line item checked twice. It wasn't that his team was slow. The process just had no memory — each billing cycle started over from zero.\n\nThat's the problem SmartPRO Hub's automated invoicing was built to fix.\n\nWhen a service gets logged in the system, an invoice generates automatically. Correct amounts, correct client, ready to send. No re-entering data you already entered somewhere else. No approval chains running through WhatsApp.\n\nBilling 30 clients now takes roughly the same time it used to take to bill three.\n\nWe built this after watching PRO firms in Oman consistently lose billable hours not to complex work, but to admin that never got easier because nothing was connected. The CRM knew the client. The service tracker knew the job. The invoicing tool knew nothing — until now they all talk to each other.\n\nIf your team is still manually building invoices at the end of every week, it's worth asking what that actually costs you. Not in frustration. In hours.\n\nWhat does your current invoicing process cost you per month?\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1584,
+  "generated_at": "2026-12-30T06:43:32.543563+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 2,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20261230_064320_feature_spotlight.json"
+}

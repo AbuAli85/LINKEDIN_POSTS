@@ -1,0 +1,19 @@
+{
+  "pillar": "feature_spotlight",
+  "topic": "Growth partner commission tracking — what gets logged automatically and what no longer needs a spreadsheet",
+  "format": "Open with the specific operational problem, then show how one SmartPRO Hub feature addresses it end-to-end",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Wednesday",
+  "post": "Every month, someone at the company opens a spreadsheet to figure out what their growth partners actually earned.\n\nThey cross-check closed deals. Manually assign commission tiers. Hope nothing slipped through since last month.\n\nIt takes hours. And there's almost always something wrong.\n\nSmartPRO Hub has commission tracking built directly into the deal pipeline. The moment a deal closes, the partner is logged, the tier is applied, the commission is calculated. No separate sheet. No end-of-month reconstruction.\n\nCustomers using the growth partner program can see — in real time — what each partner has earned, what's pending, and what's ready to pay out. Same screen where the deal was managed.\n\nWe built it this way because nobody should spend half a day reconciling numbers that a system already has.\n\nIf your team is still doing this manually, it's not a process problem. It's a missing feature.\n\nOne question worth asking your current vendor: does closing a deal automatically trigger a commission record?\n\nIf the answer involves a spreadsheet, you have your answer.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=feature-spotlight\n\n#SmartPROHub\n#OmanBusiness\n#HRTech\n#GCCBusiness\n#SMEOman",
+  "char_count": 1263,
+  "generated_at": "2026-12-31T06:43:22.579995+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "has_variant": true
+}

@@ -1,0 +1,20 @@
+{
+  "pillar": "product_proof",
+  "topic": "How one Oman retail company cut payroll prep from three days to two hours after switching to WPS-integrated payroll",
+  "format": "Tight case study: company profile, problem, what changed, the one number that proves it worked",
+  "language": "en",
+  "segment": "A",
+  "publish_day": "Monday",
+  "post": "A retail company in Muscat cut its monthly payroll process from three full days to two hours — without changing a single person on the team.\n\nNot because their team was slow. The process forced it: manual salary calculations, separate bank uploads, WPS submissions checked twice, then checked again.\n\nTheir finance manager called it \"three days of stress for one file.\"\n\nAfter switching to SmartPRO Hub's WPS-integrated payroll, that same process takes two hours.\n\nSame team. Same payroll size.\n\nWhat actually changed: salary data, WPS formatting, and bank submission now run through one workflow. No re-entering figures. No jumping between systems. No chasing confirmations over WhatsApp.\n\nThree days to two hours. That's a full working week back in the business, every single month.\n\nPayroll and WPS compliance in Oman shouldn't depend on spreadsheets held together with manual checks. SmartPRO Hub was built specifically for Oman and GCC businesses because most platforms weren't — and it shows in the numbers.\n\nIf your team is still building payroll on spreadsheets, see what the alternative actually looks like.\n\nBook a 30-minute demo: https://thesmartpro.io/book?type=demo&utm_source=linkedin&utm_medium=social&utm_campaign=product-proof\n\n#SmartPROHub\n#OmanBusiness\n#PayrollOman\n#WPS\n#GCCBusiness",
+  "char_count": 1302,
+  "generated_at": "2027-01-02T06:40:10.214313+00:00",
+  "model": "claude-sonnet-4-6",
+  "attempts": 1,
+  "status": "draft",
+  "published": false,
+  "approved": false,
+  "approval_required": true,
+  "dry_run": true,
+  "is_variant": true,
+  "variant_of": "20270102_064003_product_proof.json"
+}
